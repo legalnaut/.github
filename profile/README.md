@@ -48,7 +48,9 @@ Legalnaut runs a remote MCP server. Add it to Claude, ChatGPT, Claude Code, Curs
 https://legalnaut.com/mcp
 ```
 
-In Claude or ChatGPT, add that address as a custom connector. In Claude Code:
+In Claude and ChatGPT, install Legalnaut from the official listing: [Claude connector directory](https://claude.ai/directory/connectors/legalnaut) · [ChatGPT directory](https://chatgpt.com/plugins/plugin_asdk_app_6b02c3c36b408191b208f013e05673cd). If the directory route does not work for your plan, add the address above as a custom connector.
+
+In Claude Code:
 
 ```bash
 claude mcp add --transport http legalnaut https://legalnaut.com/mcp
@@ -59,7 +61,7 @@ claude mcp add --transport http legalnaut https://legalnaut.com/mcp
 - Connections are read only unless you allow changes. The assistant never deletes anything and cannot reach settings, the team or billing.
 - The assistant works within your role in each matter, and every call goes into the matter's audit log.
 - Included in every plan and the trial. Questions use no pages.
-- Listed in the official MCP Registry as `com.legalnaut/legalnaut`.
+- Listed in the Claude connector directory, the ChatGPT directory and the official MCP Registry as `com.legalnaut/legalnaut`.
 
 Setup for each assistant: [legalnaut.github.io/mcp](https://legalnaut.github.io/mcp/) · [MCP server overview](https://legalnaut.com/mcp-server) · [full setup guide](https://legalnaut.com/docs/mcp)
 
